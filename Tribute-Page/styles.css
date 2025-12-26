@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(120deg, #F6EFE6, #EFE4D2);
+    color: #2F2A26;
+}
+
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 30px 50px rgba(122, 92, 62, 0.25);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-4px);
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+    background: linear-gradient(to right, #D8B98A, #CDB892);
+}
+
+.header img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.header h1 {
+    font-size: 42px;
+    margin: 0;
+    color: #2F2A26;
+}
+
+.tagline {
+    margin-top: 8px;
+    font-size: 16px;
+    color: #4A4036;
+}
+
+
+.content {
+    padding: 40px;
+}
+
+.content h2 {
+    font-size: 22px;
+    color: #7A5C3E;
+    margin-top: 32px;
+    position: relative;
+}
+
+.content h2::after {
+    content: "";
+    width: 45px;
+    height: 4px;
+    background-color: #B68A4A;
+    display: block;
+    margin-top: 6px;
+    border-radius: 2px;
+}
+
+.content p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+
+.highlight {
+    background: linear-gradient(to right, #F6EFE6, #EFE4D2);
+    padding: 18px;
+    border-left: 5px solid #B68A4A;
+    border-radius: 8px;
+    font-style: italic;
+}
+
+
+a {
+    color: #9C6B3D;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+footer {
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+    color: #4A4036;
+    background-color: #F6EFE6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+}
